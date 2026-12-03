@@ -1,4 +1,5 @@
 import Link from "next/link";
+import copy from "./copy.json";
 import {
   SeoPageShell,
   SeoSection,
@@ -25,9 +26,8 @@ const FAQ = [
 ];
 
 export const metadata = buildSeoMetadata({
-  title: "Stale CRM Contact Blocked — AI Sales Agent Governance",
-  description:
-    "AI sales agent governance for stale CRM records: block vendor-facing emails when HubSpot or Salesforce contact data is too old, with approval and audit trails.",
+  title: copy.metadata_title,
+  description: copy.metadata_description,
   path: PATH,
   keywords: [
     "AI agent wrong email CRM stale",
@@ -66,6 +66,8 @@ export default function StaleCrmContactAgentBlockedPage() {
           { value: "14d", label: "freshness limit" },
           { value: "Gmail", label: "blocked action" },
         ]}
+        primaryCta={copy.primary_cta}
+        secondaryCta={copy.secondary_cta}
         faq={FAQ}
       >
         <SeoSection title="The failure mode RevOps recognizes">
@@ -81,38 +83,11 @@ export default function StaleCrmContactAgentBlockedPage() {
           </p>
         </SeoSection>
 
-        <SeoSection title="What the live demo blocks">
-          <p>
-            LoopLabs includes this exact stale-CRM scenario in the{" "}
-            <Link href="/agent-governance-demo" className="text-indigo-300 hover:text-indigo-200">
-              live demo
-            </Link>
-            : an SDR agent attempts a Gmail send using a HubSpot contact that is
-            41 days old. The policy says external sends require records fresher
-            than 14 days, so the email is blocked before it leaves.
-          </p>
-          <SeoCards
-            items={[
-              {
-                title: "Source-of-truth freshness",
-                body: "The receipt shows HubSpot as the source and the exact last-sync age, not just the agent's confidence.",
-                tone: "ok",
-              },
-              {
-                title: "External send held",
-                body: "Gmail send is the governed action. CRM and calendar tasks can be lower risk, but the external email waits.",
-                tone: "warn",
-              },
-              {
-                title: "Refresh or signed override",
-                body: "The reviewer can send it back to refresh the record or approve an explicit exception that stays in the audit trail.",
-              },
-              {
-                title: "Receipt after decision",
-                body: "The audit record separates the blocked request, any approval, and the final external result.",
-              },
-            ]}
-          />
+        <SeoSection title={copy.section_title}>
+          {copy.section_paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+          <SeoCards items={copy.cards} />
         </SeoSection>
 
         <SeoSection title="The policy to start with">
