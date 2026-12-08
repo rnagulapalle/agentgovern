@@ -86,3 +86,12 @@ Next: exact changed-payload refusal and accepted-email/timeout evidence using th
 ## November30 measured checkpoint
 
 Latest fullyreportedWebNovember22–28versusNovember15–21:179/290propertyimpressions,2/0clicks; frozenCISOsegment5/8impressions,0/0clicks. Visible47queryrows81/115impressions and0/0clicks; suppressedqueries preventclassifying propertyclicks.17pagerows181/292impressions,2/0clicks. Equal28daysNov1–28versusOct4–31:734/370impressions,6/1clicks. Currentstrict relevant-query-v1 re-evaluationpending,notzero; historicaltargets intact. Fixed30Perplexitysessions show3LoopLabssourcecitations, all existingnarrowworkflowpages; oneengine,notranking/endorsement. PostHogfixedweek12/22visitorsand0/0booking-linkpersons; bookings/attendanceunknown. PrivateActionsURLstillindexed/oldOct9crawl; no newremoval/indexrequest. CISOrefresh62ed01e remainsundeployed under unchangedissuerlocationhold. Continuecitedpages/measurement,improveoneexistingproof-to-intakepath,consolidatevariants,stopblindheldretries. Detailed90dayplanNov30–Feb27 andweekly1booking/1attendance targets inSEO_AEO_GTM_8_WEEK_PLAN.md November30section. December22targets andNovember18misses retained. The exact measurement windows and limits are retained in the private operating records.
+
+### December 7 weekly scorecard
+
+| Web property comparison | Current | Prior |
+| --- | --- | --- |
+| Seven-day impressions / clicks / CTR / position | 177 / 0 / 0% / 27.5 | 179 / 2 / 1.1% / 35.3 |
+| 28-day impressions / clicks / CTR / position | 779 / 2 / 0.3% / 28.8 | 398 / 4 / 1.0% / 34.4 |
+
+All countries and devices, with no query filter. The dated charts confirmed November 29–December 5 and November 8–December 5. The preceding equal windows are November 22–28 and October 11–November 7. Search Console reported a four-hour update lag. The 40 visible query rows account for 52 / 81 impressions and zero reported clicks in both weeks. The 23 page rows account for 188 / 181 impressions and 0 / 2 clicks. The frozen CISO segment showed 3 / 5 impressions and 0 / 0 clicks. The historical strict and branded segments each showed zero visible impressions and clicks. Google withholds some query data. Detailed indexability and funnel progression remain unverified. Keep the November 18 historical targets and December 22 stretch targets. Continue the stale-CRM simulation-to-intake review before adding a new article.
